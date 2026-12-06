@@ -1,0 +1,20 @@
+{
+  "name": "igwn_auth_utils",
+  "package": "igwn-auth-utils",
+  "version": "1.0.0",
+  "title": "مكتبة igwn_auth_utils — مكتبة igwn_auth_utils للغة APL للغة APL",
+  "description": "مكتبة igwn_auth_utils للغة APL. كلمات عربية للغة APL تلف حزمة igwn_auth_utils.",
+  "entry": "igwn_auth_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "igwn-auth-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "igwn_auth_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-igwn_auth_utils"
+}
